@@ -17,6 +17,11 @@
 
 ## Antwoord (bericht) opdrachtgever 🗣️
 
+<img width="700" alt="Scherm­afbeelding 2023-09-26 om 14 30 14" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/c0c2c901-eae7-49fe-a31b-6c6ada3386b2">
+
+<img width="700" alt="" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/e4fe2a7c-8e5e-4083-b747-ae8576782e55">
+
+
 ## Gemaakte aanpassingen na antwoord opdrachtgever ✍🏾
 
 ## Toestemming aanpassen debriefing 🗣️
