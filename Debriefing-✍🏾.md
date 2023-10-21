@@ -19,7 +19,9 @@
 
 <img width="700" alt="" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/e4fe2a7c-8e5e-4083-b747-ae8576782e55">
 
+## Toestemming aanpassen debriefing 🗣️
 
 ## Gemaakte aanpassingen na antwoord opdrachtgever ✍🏾
 
-## Toestemming aanpassen debriefing 🗣️
+
+
