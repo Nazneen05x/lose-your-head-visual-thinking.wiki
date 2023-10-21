@@ -8,8 +8,6 @@
 <img width="650" alt="gesprek debriefing" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/cdae7768-36ce-4d8a-b626-3e2cfb520713">
 
 
-## Gemaakte aanpassingen ✍🏾
-
 ## Communicatie Teamleden 🗣️
 
 <img width="600" alt="whatsapp gesprek" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/f4a0a45f-483f-4362-85d7-40239b52c9a0">
