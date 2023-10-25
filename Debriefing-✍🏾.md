@@ -24,4 +24,4 @@
 ## Gemaakte aanpassingen na antwoord opdrachtgever ✍🏾
 
 
-![image](https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/fdc8667c-9c6c-427c-8fa8-42bdd5194cfb)
+
