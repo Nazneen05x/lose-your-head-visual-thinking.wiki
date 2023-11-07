@@ -1,3 +1,5 @@
+## Briefing 👥
+
 ## Geschreven debriefing ✍🏾
 <img width="350" alt="Scherm­afbeelding 2023-10-17 om 10 18 14" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/b4cf926c-1a97-43bf-b36d-90714929304e">
 
@@ -11,6 +13,8 @@
 ## Communicatie Teamleden 🗣️
 
 <img width="600" alt="whatsapp gesprek" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/f4a0a45f-483f-4362-85d7-40239b52c9a0">
+
+## Toegevoegde (aanpassingen) tekst debriefing ✍🏾
 
 
 ## Antwoord (bericht) opdrachtgever 🗣️
