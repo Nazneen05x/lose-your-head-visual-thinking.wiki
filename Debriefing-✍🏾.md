@@ -28,7 +28,7 @@
 
 ## Toestemming aanpassen debriefing 🗣️
 
-<img width="700" alt="bewijs" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/017952c9-a8ef-429e-9291-b7dfa0098408">
+<img width="500" alt="bewijs" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/017952c9-a8ef-429e-9291-b7dfa0098408">
 
 
 ## Gemaakte aanpassingen na antwoord opdrachtgever ✍🏾
