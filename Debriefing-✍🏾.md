@@ -1,5 +1,8 @@
 ## Briefing 👥
 
+<img width="700" alt="Scherm­afbeelding 2023-10-26 om 02 06 49" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/0b417da4-223f-482a-8aab-15680eb03adc">
+
+
 ## Geschreven debriefing ✍🏾
 <img width="350" alt="Scherm­afbeelding 2023-10-17 om 10 18 14" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/b4cf926c-1a97-43bf-b36d-90714929304e">
 
