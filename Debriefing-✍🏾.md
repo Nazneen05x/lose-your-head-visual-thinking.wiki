@@ -24,6 +24,8 @@ Dit is ons geschreven debriefing voor onze opdrachtgever Visual thinking.
 
 ## Toegevoegde (aanpassingen) tekst debriefing ✍🏾
 
+Hieronder bewijs dat ik tekst heb toegevoegd (aangepast) aan de debriefing. Wegens privacy bepaalde informatie wit gemaakt.
+
 <img width="700" alt="Scherm­afbeelding 2023-10-17 om 12 57 04" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/c170318f-a160-4652-8efb-c08deabb3566">
 
 <img width="700" alt="Scherm­afbeelding 2023-10-17 om 12 58 02" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/febc0428-71e6-4b19-9353-929aed9d9591">
