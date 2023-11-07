@@ -1,6 +1,6 @@
 ## Briefing 👥
 
-Maandag 25 september hadden we een briefing van de opdrachtgever (Visual thinking). Tijdens de verhaal van de opdrachtgever (Visual thinking) heb ik aantekeningen (samenvatting) gemaakt.
+Maandag 25 september hadden we een briefing van de opdrachtgever (Visual thinking). Tijdens het verhaal van de opdrachtgever (Visual thinking) heb ik aantekeningen (samenvatting) gemaakt.
 
 <img width="700" alt="Scherm­afbeelding 2023-10-26 om 02 06 49" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/0b417da4-223f-482a-8aab-15680eb03adc">
 
