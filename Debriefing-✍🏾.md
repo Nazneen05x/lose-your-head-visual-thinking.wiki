@@ -42,4 +42,10 @@
 ## Gemaakte aanpassingen na antwoord opdrachtgever ✍🏾
 
 
+<img width="700" alt="Scherm­afbeelding 2023-11-07 om 01 55 36" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/b17d6635-195b-4937-9ad9-14a5b046f741">
+
+<img width="700" alt="Scherm­afbeelding 2023-11-07 om 01 55 48" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/142a4157-e31a-4844-9ce1-b413569f2858">
+<img width="700" alt="Scherm­afbeelding 2023-11-07 om 01 55 58" src="https://github.com/Nazneen05x/lose-your-head-visual-thinking/assets/112861261/5dae30b0-b8f7-4783-a9d9-cfda0a003bfd">
+
+
 
