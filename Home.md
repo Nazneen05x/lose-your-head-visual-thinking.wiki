@@ -1,1 +1,3 @@
-Welcome to the lose-your-head-visual-thinking wiki!
+## WELCOME TO THE LOSE-YOUR-HEAD-VISUAL-THINKING💭 WIKI!
+
+### Persoonlijk wiki 👤
